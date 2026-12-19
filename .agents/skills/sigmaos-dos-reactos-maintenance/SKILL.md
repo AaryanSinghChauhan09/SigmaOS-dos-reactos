@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dos-reactos-maintenance
-description: Maintain SigmaOS-dos-reactos (system): SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
+description: "Maintain SigmaOS-dos-reactos (system): SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility"
 ---
 
 # SigmaOS-dos-reactos Maintenance & Parity Skill
