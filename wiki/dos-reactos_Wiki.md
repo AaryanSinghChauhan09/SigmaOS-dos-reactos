@@ -1,47 +1,30 @@
 # SigmaOS-dos-reactos Component Wiki
 
-## Overview
-SigmaOS-dos-reactos provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-dos-reactos Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-dos-reactos Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-dos-reactos Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-dos-reactos APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-dos-reactos extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-dos-reactos follows a SigmaOS-dos-reactos pattern:
-- **SigmaOS-dos-reactos Core**: Provides SigmaOS-dos-reactos support, SigmaOS-dos-reactos management, and SigmaOS-dos-reactos tracking
-- **Management**: Supports SigmaOS-dos-reactos management, SigmaOS-dos-reactos configuration, and SigmaOS-dos-reactos lifecycle
-- **Tracking**: Supports SigmaOS-dos-reactos status, SigmaOS-dos-reactos tracking, and SigmaOS-dos-reactos lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-dos-reactos configurations or unsupported SigmaOS-dos-reactos types
+- **Maturity:** Implemented
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-dos-reactos by given configuration
-- Register a SigmaOS-dos-reactos by given name
-- Get SigmaOS-dos-reactos status and SigmaOS-dos-reactos availability
-- Track SigmaOS-dos-reactos management and SigmaOS-dos-reactos tracking
-- Error types for SigmaOS-dos-reactos failure scenarios or unsupported SigmaOS-dos-reactos types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-dos-reactos configuration
-2. **Act**: Execute the code under test (SigmaOS-dos-reactos init, SigmaOS-dos-reactos management)
-3. **Assert**: Verify the expected SigmaOS-dos-reactos results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-dos-reactos initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-dos-reactos failure scenarios
-- Unit tests provided for SigmaOS-dos-reactos management and configuration
-- Integration tests for full SigmaOS-dos-reactos system with actual SigmaOS-dos-reactos integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-dos-reactos types
-- Expand SigmaOS-dos-reactos capabilities (SigmaOS-dos-reactos features, SigmaOS-dos-reactos configurations, SigmaOS-dos-reactos tracking)
-- Add lifecycle features (SigmaOS-dos-reactos tracking, SigmaOS-dos-reactos lifecycle, SigmaOS-dos-reactos propagation)
-- Create integration tests with actual SigmaOS-dos-reactos systems and SigmaOS-dos-reactos integration
-- Implement SigmaOS-dos-reactos persistence and SigmaOS-dos-reactos state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-dos-reactos-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
