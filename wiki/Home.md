@@ -1,10 +1,10 @@
 # SigmaOS-dos-reactos
 
-SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
+DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
 
 ## Overview
 
-`SigmaOS-dos-reactos` — SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility. It follows the fleet-wide
+`SigmaOS-dos-reactos` — DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

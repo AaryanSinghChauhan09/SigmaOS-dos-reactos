@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-dos-reactos
-- **Description:** SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
+- **Description:** DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
 - **Implementation:** Rust — 2 source file(s), ~184 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1

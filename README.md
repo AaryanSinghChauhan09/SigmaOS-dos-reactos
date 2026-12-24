@@ -1,6 +1,6 @@
 # SigmaOS-dos-reactos
 
-- **Description:** SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
+- **Description:** DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~184 non-empty LOC
 - **Tests:** inline/unit tests detected

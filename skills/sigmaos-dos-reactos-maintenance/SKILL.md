@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-dos-reactos` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-dos-reactos` |
 | **Kebab** | `dos-reactos` |
-| **Description** | SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility |
+| **Description** | DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

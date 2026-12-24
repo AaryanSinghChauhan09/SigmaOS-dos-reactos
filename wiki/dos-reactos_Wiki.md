@@ -1,6 +1,6 @@
 # SigmaOS-dos-reactos Component Wiki
 
-SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
+DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
 
 ## Component contract
 
