@@ -1,6 +1,7 @@
 ## SigmaOS-dos-reactos
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dos-reactos — Development Plan
 - [dos-reactos_Wiki](dos-reactos_Wiki.md) — SigmaOS-dos-reactos Component Wiki
 
 ## Fleet
