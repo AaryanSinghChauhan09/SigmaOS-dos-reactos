@@ -3,6 +3,7 @@
 //! Subsystem component of SigmaOS following core architectural principles:
 //! DRY, KISS, SOLID, AAA testing, Separation of Concerns, Gall's Law.
 
+#![forbid(unsafe_code)]
 /// Configuration contract for SigmaOS-dos-reactos
 #[derive(Debug, Clone, PartialEq)]
 pub struct Config {
